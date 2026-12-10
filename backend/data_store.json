@@ -1,0 +1,1050 @@
+{
+  "requests": [
+    {
+      "area_name": "Ballari",
+      "history": [
+        {
+          "people_affected": 860,
+          "items": [
+            {
+              "resource": "Life Jackets & Buoys",
+              "qty": 250
+            }
+          ],
+          "severity_score": 573
+        }
+      ],
+      "decision": "REJECTED"
+    },
+    {
+      "area_name": "Belagavi",
+      "history": [
+        {
+          "people_affected": 1000,
+          "items": [
+            {
+              "resource": "Thermal Blankets",
+              "qty": 64
+            },
+            {
+              "resource": "Snake Antivenom Vials",
+              "qty": 250
+            }
+          ],
+          "severity_score": 714
+        }
+      ],
+      "decision": "REJECTED"
+    },
+    {
+      "area_name": "Bengaluru Rural",
+      "history": [
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 500
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            }
+          ],
+          "severity_score": 383
+        }
+      ],
+      "decision": "REJECTED"
+    },
+    {
+      "area_name": "Chikkaballapura",
+      "history": [
+        {
+          "people_affected": 860,
+          "items": [
+            {
+              "resource": "Emergency Sleeping Mats",
+              "qty": 500
+            },
+            {
+              "resource": "Snake Antivenom Vials",
+              "qty": 250
+            },
+            {
+              "resource": "Emergency Sleeping Mats",
+              "qty": 250
+            }
+          ],
+          "severity_score": 648
+        }
+      ],
+      "decision": "REJECTED"
+    },
+    {
+      "area_name": "Kodagu (Madikeri)",
+      "history": [
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Thermal Blankets",
+              "qty": 500
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            },
+            {
+              "resource": "Ready-to-Eat MRE Packets",
+              "qty": 250
+            }
+          ],
+          "severity_score": 496
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Thermal Blankets",
+              "qty": 500
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            },
+            {
+              "resource": "Ready-to-Eat MRE Packets",
+              "qty": 250
+            }
+          ],
+          "severity_score": 496
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Portable Generators (Diesel)",
+              "qty": 5
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            }
+          ],
+          "severity_score": 347
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Thermal Blankets",
+              "qty": 64
+            },
+            {
+              "resource": "Snake Antivenom Vials",
+              "qty": 250
+            }
+          ],
+          "severity_score": 389
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 50
+            }
+          ],
+          "severity_score": 336
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 50
+            }
+          ],
+          "severity_score": 336
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 50
+            }
+          ],
+          "severity_score": 336
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 50
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            }
+          ],
+          "severity_score": 356
+        },
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 50
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            }
+          ],
+          "severity_score": 356
+        }
+      ],
+      "decision": "DISPATCHED"
+    },
+    {
+      "area_name": "Vijayanagara (Hosapete)",
+      "history": [
+        {
+          "people_affected": 500,
+          "items": [
+            {
+              "resource": "Water Bottles (Pallets)",
+              "qty": 500
+            },
+            {
+              "resource": "First Aid Trauma Kits",
+              "qty": 100
+            }
+          ],
+          "severity_score": 469
+        }
+      ],
+      "decision": "REJECTED"
+    }
+  ],
+  "inventory": {
+    "name": "State Central Depot",
+    "qty": null,
+    "children": [
+      {
+        "name": "Essential Sustenance",
+        "qty": null,
+        "children": [
+          {
+            "name": "Water Bottles (Pallets)",
+            "qty": 1000,
+            "children": []
+          },
+          {
+            "name": "Ready-to-Eat MRE Packets",
+            "qty": 4750,
+            "children": []
+          },
+          {
+            "name": "Infant Formula & Milk Powder",
+            "qty": 600,
+            "children": []
+          },
+          {
+            "name": "Water Purification Tablets",
+            "qty": 1500,
+            "children": []
+          },
+          {
+            "name": "Dry Grain Bags (Rice/Dal)",
+            "qty": 800,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Medical & Trauma",
+        "qty": null,
+        "children": [
+          {
+            "name": "First Aid Trauma Kits",
+            "qty": 9600,
+            "children": []
+          },
+          {
+            "name": "Emergency Antibiotics & IV",
+            "qty": 4500,
+            "children": []
+          },
+          {
+            "name": "Snake Antivenom Vials",
+            "qty": 5000,
+            "children": []
+          },
+          {
+            "name": "Surgical Bandages & Dressing",
+            "qty": 750,
+            "children": []
+          },
+          {
+            "name": "Oxygen Cylinders (Portable)",
+            "qty": 115,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Shelter & Warmth",
+        "qty": null,
+        "children": [
+          {
+            "name": "Thermal Blankets",
+            "qty": 744,
+            "children": []
+          },
+          {
+            "name": "Waterproof Family Tents",
+            "qty": 300,
+            "children": []
+          },
+          {
+            "name": "Tarpaulin Sheets",
+            "qty": 1000,
+            "children": []
+          },
+          {
+            "name": "Emergency Sleeping Mats",
+            "qty": 600,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Search, Rescue & Power",
+        "qty": null,
+        "children": [
+          {
+            "name": "Inflatable Rescue Boats",
+            "qty": 600,
+            "children": []
+          },
+          {
+            "name": "Life Jackets & Buoys",
+            "qty": 5000,
+            "children": []
+          },
+          {
+            "name": "Portable Generators (Diesel)",
+            "qty": 55,
+            "children": []
+          },
+          {
+            "name": "High-Power Searchlights",
+            "qty": 250,
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Sanitation & Hygiene",
+        "qty": null,
+        "children": [
+          {
+            "name": "Emergency Hygiene Kits",
+            "qty": 1100,
+            "children": []
+          },
+          {
+            "name": "Chlorine Bleach Disinfectant",
+            "qty": 350,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "historical_allocations": [
+    {
+      "timestamp": "19 Nov 2026, 01:44 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Ready-to-Eat MRE Packets",
+      "requested_qty": 250,
+      "allocated_qty": 250,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 496
+    },
+    {
+      "timestamp": "19 Nov 2026, 01:44 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 496
+    },
+    {
+      "timestamp": "19 Nov 2026, 01:44 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Thermal Blankets",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 496
+    },
+    {
+      "timestamp": "19 Nov 2026, 12:40 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 347
+    },
+    {
+      "timestamp": "19 Nov 2026, 12:40 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Portable Generators (Diesel)",
+      "requested_qty": 5,
+      "allocated_qty": 5,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 347
+    },
+    {
+      "timestamp": "04 Nov 2026, 09:01 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 389
+    },
+    {
+      "timestamp": "04 Nov 2026, 09:01 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Thermal Blankets",
+      "requested_qty": 64,
+      "allocated_qty": 64,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 389
+    },
+    {
+      "timestamp": "04 Nov 2026, 09:01 PM",
+      "area": "Belagavi",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 714
+    },
+    {
+      "timestamp": "04 Nov 2026, 09:01 PM",
+      "area": "Belagavi",
+      "resource": "Thermal Blankets",
+      "requested_qty": 64,
+      "allocated_qty": 64,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 714
+    },
+    {
+      "timestamp": "04 Nov 2026, 07:49 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 389
+    },
+    {
+      "timestamp": "04 Nov 2026, 07:49 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Thermal Blankets",
+      "requested_qty": 64,
+      "allocated_qty": 64,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 389
+    },
+    {
+      "timestamp": "04 Nov 2026, 07:49 PM",
+      "area": "Belagavi",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 714
+    },
+    {
+      "timestamp": "04 Nov 2026, 07:49 PM",
+      "area": "Belagavi",
+      "resource": "Thermal Blankets",
+      "requested_qty": 64,
+      "allocated_qty": 64,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 714
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 100,
+      "status": "PARTIALLY ALLOCATED",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "03 Nov 2026, 02:56 PM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Bengaluru Rural",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 383
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "First Aid Trauma Kits",
+      "requested_qty": 100,
+      "allocated_qty": 100,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Vijayanagara (Hosapete)",
+      "resource": "Water Bottles (Pallets)",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 469
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 150,
+      "status": "PARTIALLY ALLOCATED",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 0,
+      "status": "DEFICIT (Out of Stock)",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 4,
+      "status": "PARTIALLY ALLOCATED",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "07 Oct 2026, 09:46 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 150,
+      "status": "PARTIALLY ALLOCATED",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "02 Sep 2026, 10:33 AM",
+      "area": "Ballari",
+      "resource": "Life Jackets & Buoys",
+      "requested_qty": 250,
+      "allocated_qty": 250,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 573
+    },
+    {
+      "timestamp": "02 Sep 2026, 10:33 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 250,
+      "allocated_qty": 250,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "02 Sep 2026, 10:33 AM",
+      "area": "Chikkaballapura",
+      "resource": "Snake Antivenom Vials",
+      "requested_qty": 250,
+      "allocated_qty": 200,
+      "status": "PARTIALLY ALLOCATED",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "02 Sep 2026, 10:33 AM",
+      "area": "Chikkaballapura",
+      "resource": "Emergency Sleeping Mats",
+      "requested_qty": 500,
+      "allocated_qty": 500,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 648
+    },
+    {
+      "timestamp": "01 Sep 2026, 11:26 PM",
+      "area": "Kodagu (Madikeri)",
+      "resource": "Oxygen Cylinders (Portable)",
+      "requested_qty": 5,
+      "allocated_qty": 5,
+      "status": "FULLY ALLOCATED",
+      "severity_score": 177
+    }
+  ],
+  "users": {
+    "admin@karnataka.gov.in": {
+      "name": "State Relief Commissioner",
+      "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin",
+      "badge": "HQ-ADMIN-01"
+    },
+    "team.kodagu@kndrf.gov.in": {
+      "name": "Kodagu Quick Response Unit",
+      "password_hash": "127c116a9f4e2228d43f82bdb8534f237ddb91797a385d4a27cf941c5fb49d01",
+      "role": "field_team",
+      "badge": "KNDRF-TEAM-04"
+    }
+  }
+}
